@@ -57,7 +57,7 @@ h2{font:italic 400 clamp(32px,9.5vw,44px)/1.1 var(--serif);color:var(--gold-l);m
 .e-card .d{font:500 12px var(--sans);color:#5b6580;margin-top:6px}
 .open .e-card{transform:translateY(-58%)}
 .e-pocket{z-index:3;background:linear-gradient(170deg,#1c3158,#132443);clip-path:polygon(0 0,50% 48%,100% 0,100% 100%,0 100%)}
-.e-gold{position:absolute;inset:0;z-index:4;pointer-events:none}
+.e-gold{position:absolute;inset:0;z-index:4;pointer-events:none;clip-path:polygon(0 0,50% 46.5%,100% 0,100% 100%,0 100%);-webkit-clip-path:polygon(0 0,50% 46.5%,100% 0,100% 100%,0 100%)}
 .e-flap{z-index:5;background:linear-gradient(180deg,#26406d,#1a2f55);clip-path:polygon(0 0,100% 0,50% 50%);transform-origin:50% 0;transition:transform 1s cubic-bezier(.6,0,.3,1)}
 .open .e-flap{transform:rotateX(180deg)}
 .e-flap.under{z-index:1}
@@ -88,7 +88,7 @@ h2{font:italic 400 clamp(32px,9.5vw,44px)/1.1 var(--serif);color:var(--gold-l);m
     <div class="e e-flap" id="flap"></div>
     <div class="e e-card"><div><img class="bi" src="bismillah-card.png" alt="بسم الله الرحمن الرحيم" lang="ar"><p class="n">Fazlur &amp; Humera</p><p class="d">14 · 01 · 2027</p></div></div>
     <div class="e e-pocket"></div>
-    <svg class="e-gold" viewBox="0 0 148 100" preserveAspectRatio="none" aria-hidden="true"><path d="M3 3H145V97H3Z" fill="none" stroke="#c9a45c" stroke-width=".5" vector-effect="non-scaling-stroke"/><path d="M0 0L74 48L148 0" fill="none" stroke="#c9a45c" stroke-width="1.2" vector-effect="non-scaling-stroke"/></svg>
+    <svg class="e-gold" viewBox="0 0 148 100" preserveAspectRatio="none" aria-hidden="true"><path d="M3 3H145V97H3Z" fill="none" stroke="#c9a45c" stroke-width=".5" vector-effect="non-scaling-stroke"/><path d="M0 0L74 48L148 0" fill="none" stroke="#c9a45c" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
     <div class="e-txt"><b class="gold">Fazlur &amp; Humera</b><small>Thursday, 14 January 2027</small></div>
     <div class="seal">F&amp;H</div>
   </div>
@@ -136,10 +136,10 @@ h2{font:italic 400 clamp(32px,9.5vw,44px)/1.1 var(--serif);color:var(--gold-l);m
     <svg class="ln line hsep" viewBox="0 0 260 18" aria-hidden="true"><use href="#gl"/></svg>
     <p class="ln inv">Together with family &amp; friends, we cordially invite you to our eldest son’s wedding celebration</p>
     <h1 class="nm" aria-label="Mohammed Fazlur Rahman">Mohammed Fazlur Rahman</h1>
-    <p class="ln of">Son of Mr. &amp; Mrs. Mohammed Rizwan ur Rahman</p>
+    <p class="ln of">Son of Mrs. &amp; Mr. Mohammed Rizwan ur Rahman</p>
     <p class="ln amp"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#st8"/></svg></p>
     <h1 class="nm" aria-label="Humera Batool Wasay">Humera Batool Wasay</h1>
-    <p class="ln of">Daughter of Mr. &amp; Mrs. Mohammed Abdul Wasay</p>
+    <p class="ln of">Daughter of Mrs. &amp; Mr. Mohammed Abdul Wasay</p>
     <p class="ln hd">14 · 01 · 2027</p>
     <a class="ln arrow" href="#events" aria-label="Scroll down"><svg viewBox="0 0 24 36" width="20" height="30"><path d="M4 8l8 8 8-8M4 20l8 8 8-8" fill="none" stroke="#c9a45c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </div>
@@ -156,10 +156,7 @@ h2{font:italic 400 clamp(32px,9.5vw,44px)/1.1 var(--serif);color:var(--gold-l);m
 <style>
 #events{padding:12svh 0 4svh;text-align:center}
 .sub{font:500 13px var(--sans);color:var(--mist);margin-top:6px}
-.fam{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;width:min(88vw,440px);margin:26px auto 6px}
-.fam p{font:500 13px/1.5 var(--sans);color:var(--mist)}
-.fam b{display:block;font:500 16px/1.35 var(--serif);color:var(--ivory);margin-top:2px}
-.evc{position:relative;width:min(88vw,440px);margin:22px auto 0;padding:30px 22px 26px;border-radius:16px;background:var(--ptex),var(--paper);color:var(--ink);text-align:center;box-shadow:0 24px 40px -24px rgba(0,0,0,.8)}
+.evc{position:relative;width:min(88vw,440px);margin:26px auto 0;padding:30px 22px 26px;border-radius:16px;background:var(--ptex),var(--paper);color:var(--ink);text-align:center;box-shadow:0 24px 40px -24px rgba(0,0,0,.8)}
 .evc::before{content:"";position:absolute;inset:8px;border:1px solid rgba(201,164,92,.8);border-radius:11px;pointer-events:none}
 .evc>*{position:relative;z-index:1}
 .evc .ic{width:46px;height:46px;margin:0 auto 6px;display:grid;place-items:center;border-radius:50%;background:var(--navy)}
@@ -176,10 +173,6 @@ h2{font:italic 400 clamp(32px,9.5vw,44px)/1.1 var(--serif);color:var(--gold-l);m
   <svg class="div rv" viewBox="0 0 300 40" aria-hidden="true"><use href="#fl"/></svg>
   <h2 class="rv">The Celebrations</h2>
   <p class="sub rv">Two evenings, InshaAllah</p>
-  <div class="fam rv">
-    <p>Groom’s parents<b>Mr. &amp; Mrs. Mohammed Rizwan ur Rahman</b></p>
-    <p>Bride’s parents<b>Mr. &amp; Mrs. Mohammed Abdul Wasay</b></p>
-  </div>
   <div id="evs"></div>
 </section>
 
